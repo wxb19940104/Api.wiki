@@ -1,1 +1,4 @@
-Welcome to the Api wiki!
+## 对接前请详细阅读以下信息
+
+### 传参说明
+1. 接口只接受post请求
