@@ -45,3 +45,18 @@
   "recMsg": "参数缺失"
 
 }
+
+### 响应参数说明
+| 名称       | 类型   | 描述         | 备注                                            |
+| ---------- | ------ | ------------ | ----------------------------------------------- |
+| goodsInfos | String | 商品编号信息 | JSON格式 goodsInfo的一个列表  goodsInfo定义如下 |
+| recCode    | int    | 状态码       |                                                 |
+| recMsg     | String | 响应信息     |                                                 |
+
+### goodsInfo
+| 名称          | 类型   | 描述          | 备注                  |
+| ------------- | ------ | ------------- | --------------------- |
+| supplyChannel | String | 供应商编号    |                       |
+| supplyName    | String | 供应商名称    |                       |
+| goodsId       | String | 商品goodsId   |                       |
+| skuIdList     | String | 下属skuId集合 | JSON格式 List<String> |
